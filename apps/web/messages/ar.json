@@ -1,0 +1,113 @@
+{
+  "app": {
+    "name": "محلّل المستندات الجمركية",
+    "shortName": "المحلّل الجمركي",
+    "disclaimer": "هذا النظام أداة مساعدة للقرار فقط. لا يُعدّ أي محتوى فيه تصنيفًا جمركيًا أو تقييمًا معتمدًا، ويجب أن يعتمده مخلّص جمركي مسؤول قبل أي إجراء.",
+    "phaseNotice": "المرحلة صفر: تحميل المستندات وحفظ بياناتها فقط. لا يوجد استخراج آلي للبيانات ولا تصنيف بنود ولا تقييم جمركي في هذه المرحلة."
+  },
+  "nav": {
+    "cases": "الملفات",
+    "logout": "تسجيل الخروج",
+    "language": "اللغة",
+    "arabic": "العربية",
+    "english": "English"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "loading": "جارٍ التحميل…",
+    "optional": "اختياري",
+    "required": "مطلوب",
+    "back": "رجوع",
+    "unknown": "غير معروف",
+    "none": "لا يوجد",
+    "actions": "الإجراءات",
+    "download": "تنزيل"
+  },
+  "auth": {
+    "loginTitle": "تسجيل الدخول",
+    "loginSubtitle": "أدخل بياناتك للوصول إلى ملفاتك الجمركية.",
+    "registerTitle": "إنشاء مؤسسة جديدة",
+    "registerSubtitle": "أنشئ مؤسستك وأول مستخدم لها.",
+    "organizationName": "اسم المؤسسة",
+    "fullName": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "passwordHint": "عشرة أحرف على الأقل.",
+    "loginAction": "دخول",
+    "registerAction": "إنشاء الحساب",
+    "noAccount": "لا تملك حسابًا؟",
+    "haveAccount": "تملك حسابًا بالفعل؟",
+    "goToRegister": "أنشئ مؤسسة",
+    "goToLogin": "تسجيل الدخول",
+    "signedInAs": "مسجّل الدخول بصفة"
+  },
+  "cases": {
+    "title": "الملفات الجمركية",
+    "subtitle": "كل ملف يمثّل شحنة استيراد واحدة ومستنداتها.",
+    "empty": "لا توجد ملفات بعد. أنشئ الملف الأول للبدء.",
+    "newTitle": "ملف جديد",
+    "reference": "الرقم المرجعي",
+    "referencePlaceholder": "مثال: JO-2026-0001",
+    "importer": "المستورد",
+    "importerPlaceholder": "اسم الشركة المستوردة",
+    "importerTaxId": "الرقم الضريبي للمستورد",
+    "destination": "بلد الوصول",
+    "destinationHelp": "الإصدار الأول يدعم الأردن فقط.",
+    "notes": "ملاحظات",
+    "create": "إنشاء الملف",
+    "documentCount": "المستندات",
+    "createdAt": "تاريخ الإنشاء",
+    "status": "الحالة",
+    "openCase": "عرض الملف",
+    "statusValues": {
+      "draft": "مسوّدة",
+      "collecting_documents": "جمع المستندات",
+      "under_analysis": "قيد التحليل",
+      "reviewed": "تمت المراجعة",
+      "closed": "مغلق"
+    }
+  },
+  "documents": {
+    "title": "المستندات",
+    "empty": "لم يتم تحميل أي مستند لهذا الملف بعد.",
+    "uploadTitle": "تحميل مستند",
+    "chooseKind": "نوع المستند",
+    "chooseFile": "الملف",
+    "upload": "تحميل",
+    "uploading": "جارٍ التحميل…",
+    "fileName": "اسم الملف",
+    "size": "الحجم",
+    "checksum": "بصمة SHA-256",
+    "uploadedAt": "تاريخ التحميل",
+    "allowedTypes": "الأنواع المسموحة: PDF، صور، Word، Excel. الحد الأقصى ٢٥ ميغابايت.",
+    "kinds": {
+      "commercial_invoice": "فاتورة تجارية",
+      "packing_list": "قائمة تعبئة",
+      "bill_of_lading": "بوليصة شحن",
+      "certificate_of_origin": "شهادة منشأ",
+      "product_catalog": "كتالوج منتجات",
+      "technical_datasheet": "بطاقة مواصفات فنية",
+      "other": "أخرى"
+    },
+    "statusValues": {
+      "uploaded": "تم التحميل",
+      "queued": "في قائمة الانتظار",
+      "processing": "قيد المعالجة",
+      "processed": "تمت المعالجة",
+      "failed": "فشل"
+    }
+  },
+  "errors": {
+    "generic": "حدث خطأ غير متوقع. حاول مرة أخرى.",
+    "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+    "duplicateFile": "هذا الملف محمّل مسبقًا في هذا الملف الجمركي.",
+    "duplicateReference": "يوجد ملف بهذا الرقم المرجعي بالفعل.",
+    "unsupportedDestination": "بلد الوصول غير مدعوم في هذا الإصدار.",
+    "unsupportedFileType": "نوع الملف غير مدعوم.",
+    "fileTooLarge": "حجم الملف يتجاوز الحد المسموح.",
+    "emptyFile": "الملف فارغ.",
+    "noFileSelected": "اختر ملفًا أولًا.",
+    "sessionExpired": "انتهت الجلسة. سجّل الدخول من جديد."
+  }
+}

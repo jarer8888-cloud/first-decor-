@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Font stacks list Arabic families first for Arabic text; the browser picks per glyph.
+   No web fonts are fetched, so the app renders identically offline. */
+@theme {
+  --font-sans:
+    "Segoe UI", "Noto Sans Arabic", "Noto Kufi Arabic", "Dubai", "Tahoma", -apple-system,
+    BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+
+  --color-ink: #0f172a;
+  --color-muted: #5b6577;
+  --color-line: #e2e6ec;
+  --color-surface: #ffffff;
+  --color-canvas: #f6f7f9;
+  --color-brand: #0d5c63;
+  --color-brand-dark: #094248;
+  --color-brand-tint: #e6f1f2;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Arabic numerals inside Arabic text read better in Latin digits for reference
+   numbers and checksums, so tabular data opts out of locale digit shaping. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Layout must never assume a direction. Components use only logical-property
+   utilities: margin/padding inline start and end, text-start and text-end, and
+   inset start and end. No left/right utilities for layout. */

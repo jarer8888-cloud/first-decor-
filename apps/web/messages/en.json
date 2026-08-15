@@ -1,0 +1,113 @@
+{
+  "app": {
+    "name": "Customs Document Analyzer",
+    "shortName": "Customs Analyzer",
+    "disclaimer": "This system is decision support only. Nothing here is a confirmed customs classification or valuation, and a responsible customs broker must approve it before any action is taken.",
+    "phaseNotice": "Phase 0: document upload and metadata only. No automated extraction, HS classification, or customs valuation is performed at this stage."
+  },
+  "nav": {
+    "cases": "Cases",
+    "logout": "Sign out",
+    "language": "Language",
+    "arabic": "العربية",
+    "english": "English"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "optional": "optional",
+    "required": "required",
+    "back": "Back",
+    "unknown": "Unknown",
+    "none": "None",
+    "actions": "Actions",
+    "download": "Download"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "loginSubtitle": "Enter your credentials to access your customs cases.",
+    "registerTitle": "Create an organisation",
+    "registerSubtitle": "Set up your organisation and its first user.",
+    "organizationName": "Organisation name",
+    "fullName": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least ten characters.",
+    "loginAction": "Sign in",
+    "registerAction": "Create account",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "goToRegister": "Create an organisation",
+    "goToLogin": "Sign in",
+    "signedInAs": "Signed in as"
+  },
+  "cases": {
+    "title": "Customs cases",
+    "subtitle": "Each case represents one import shipment and its documents.",
+    "empty": "No cases yet. Create the first one to get started.",
+    "newTitle": "New case",
+    "reference": "Reference number",
+    "referencePlaceholder": "e.g. JO-2026-0001",
+    "importer": "Importer",
+    "importerPlaceholder": "Importing company name",
+    "importerTaxId": "Importer tax ID",
+    "destination": "Destination country",
+    "destinationHelp": "V1 supports Jordan only.",
+    "notes": "Notes",
+    "create": "Create case",
+    "documentCount": "Documents",
+    "createdAt": "Created",
+    "status": "Status",
+    "openCase": "Open case",
+    "statusValues": {
+      "draft": "Draft",
+      "collecting_documents": "Collecting documents",
+      "under_analysis": "Under analysis",
+      "reviewed": "Reviewed",
+      "closed": "Closed"
+    }
+  },
+  "documents": {
+    "title": "Documents",
+    "empty": "No documents uploaded to this case yet.",
+    "uploadTitle": "Upload a document",
+    "chooseKind": "Document type",
+    "chooseFile": "File",
+    "upload": "Upload",
+    "uploading": "Uploading…",
+    "fileName": "File name",
+    "size": "Size",
+    "checksum": "SHA-256",
+    "uploadedAt": "Uploaded",
+    "allowedTypes": "Allowed: PDF, images, Word, Excel. Maximum 25 MB.",
+    "kinds": {
+      "commercial_invoice": "Commercial invoice",
+      "packing_list": "Packing list",
+      "bill_of_lading": "Bill of lading",
+      "certificate_of_origin": "Certificate of origin",
+      "product_catalog": "Product catalog",
+      "technical_datasheet": "Technical datasheet",
+      "other": "Other"
+    },
+    "statusValues": {
+      "uploaded": "Uploaded",
+      "queued": "Queued",
+      "processing": "Processing",
+      "processed": "Processed",
+      "failed": "Failed"
+    }
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "invalidCredentials": "Incorrect email or password.",
+    "duplicateFile": "This file has already been uploaded to this case.",
+    "duplicateReference": "A case with this reference already exists.",
+    "unsupportedDestination": "That destination country is not supported in this release.",
+    "unsupportedFileType": "That file type is not supported.",
+    "fileTooLarge": "The file exceeds the maximum allowed size.",
+    "emptyFile": "The file is empty.",
+    "noFileSelected": "Choose a file first.",
+    "sessionExpired": "Your session expired. Please sign in again."
+  }
+}
